@@ -102,6 +102,7 @@ Questi indirizzi rimangono stabili tra i riavvii perché le chiavi private persi
 ```sh
 BITCOIN_RPC_USER=
 BITCOIN_RPC_PASSWORD=
+BTCEXP_PASSWORD=
 ```
 
 Le credenziali RPC vengono passate a `bitcoind` come argomenti da riga di comando (non memorizzate in `bitcoin.conf`) in modo da non comparire nel file di configurazione su disco.

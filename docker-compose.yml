@@ -39,6 +39,7 @@ services:
       - BTCEXP_BITCOIND_PORT=8332
       - BTCEXP_BITCOIND_USER=${BITCOIN_RPC_USER}
       - BTCEXP_BITCOIND_PASS=${BITCOIN_RPC_PASSWORD}
+      - BTCEXP_BASIC_AUTH_PASSWORD=${BTCEXP_PASSWORD}
       # This flag disables heavy queries (like UTXO summaries) 
       # which prevents the UI from freezing when running on a pruned/syncing node.
       - BTCEXP_SLOW_DEVICE_MODE=true 

@@ -102,6 +102,7 @@ These addresses are stable across restarts because the private keys persist in `
 ```sh
 BITCOIN_RPC_USER=
 BITCOIN_RPC_PASSWORD=
+BTCEXP_PASSWORD=
 ```
 
 RPC credentials are passed to `bitcoind` as command-line arguments (not stored in `bitcoin.conf`) so they stay out of the config file on disk.

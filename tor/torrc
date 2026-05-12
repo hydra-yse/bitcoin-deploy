@@ -1,0 +1,10 @@
+SocksPort 0.0.0.0:9050
+SocksPolicy accept 172.28.0.0/16
+Log notice stdout
+DataDirectory /var/lib/tor
+
+HiddenServiceDir /var/lib/tor/bitcoin
+HiddenServicePort 8333 172.28.0.11:8333
+
+HiddenServiceDir /var/lib/tor/explorer
+HiddenServicePort 80 172.28.0.12:8080

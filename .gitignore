@@ -1,0 +1,12 @@
+# General
+.env
+
+# Bitcoin
+bitcoind/data
+bitcoind/logs
+
+# Tor
+tor/data
+
+# Mempool
+mempool/db

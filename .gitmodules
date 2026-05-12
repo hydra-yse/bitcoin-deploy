@@ -1,0 +1,3 @@
+[submodule "explorer/btc-rpc-explorer"]
+	path = explorer/btc-rpc-explorer
+	url = https://github.com/janoside/btc-rpc-explorer
